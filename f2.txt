@@ -1,0 +1,1 @@
+A hash table is a data structure used to store data in a way that allows very fast insertion, deletion, and lookup operations.
